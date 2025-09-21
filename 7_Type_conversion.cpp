@@ -1,0 +1,14 @@
+   
+  #include<iostream>
+ 
+
+int main() {
+	// type conversion = converting a value from one data type to another
+  // implicit conversion (automatically) 
+  // explicit conversion (manually by programmer) - casting
+  int correcrt=7;
+  int total=10;
+  double score=correcrt/(double)total *100; // implicit conversion
+  std::cout << "Your score is " << score << "%" << '\n';
+ return 0;
+}
