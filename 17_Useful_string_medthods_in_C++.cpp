@@ -11,7 +11,7 @@ int main() {
     name.append ("@gmail.com"); // appends a string to the end of the original string
 
     if (name.length()>25) {
-        std::cout << "Your name cant be longer than 12 characters!" << '\n';
+        std::cout << "Your name can't be longer than 25 characters!" << '\n';
     }
     else if (name.empty()) {
         std::cout << "You must enter a name!" << '\n';
