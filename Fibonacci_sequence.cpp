@@ -1,44 +1,40 @@
-   
-  #include<iostream>
+#include<iostream>
+#include<iomanip>
+#include<stdlib.h>
+#include<math.h>
 
-  
- 
+using namespace std;
 
-int main() {
-    int a=0;
-    int b=1;
-    int sum=a+b;
+int main()
+{
     int n;
-    int count=2; // because 0 and 1 are already in the sequence
+    cin >> n;
     
-    std::cout << "Fibonacci Sequence" << '\n';
-    std::cout << "Please enter a number from 1 to 10000: ";
-    std::cin >> n;
+    unsigned long long a = 0; 
+    unsigned long long b = 1; 
+    unsigned long long value = 0;
     
-    if (n==0) {
-        std::cout << "This number is part of the Fibonacci sequence and it is the first term."<< '\n';
+    if (n==1) {
+        value = 0;
     }
-    else if (n==1) {
-        std::cout << "This number is part of the Fibonacci sequence and it is the second and third term." << '\n';
+    else if (n==2) {
+        value = 1;
     }
     else {
-        while (sum<n) {
-            a=b;
-            b=sum;
-            sum=a+b;
-            count++;
-        }
-        if (sum==n) {
-            std::cout << "This number is part of the Fibonacci sequence and it is the " << count+1 << " term." << '\n';
-        }
-        else {
-            std::cout << "This number is not part of the Fibonacci sequence." << '\n';
-        }
+     for (int i = 3; i <= n; ++i) {
+        value = a + b;
+        a = b;
+        b = value;
+       
+      }
     }
+    
+    cout << value;
+    
+    
+    
+    
+    
     return 0;
+    
 }
-
-
-  
-
- 
